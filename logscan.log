@@ -1,0 +1,6 @@
+2025-12-14 23:39:14,392 INFO Start analysis of logs\sample.log
+2025-12-14 23:39:14,394 INFO Report written to outpute\test\report.csv
+2025-12-14 23:39:40,850 INFO Start analysis of logs\sample.log
+2025-12-14 23:39:40,852 INFO Report written to outpute\report.json
+2025-12-14 23:39:49,081 INFO Start analysis of logs\sample.log
+2025-12-14 23:39:49,082 INFO Report written to outpute\report.csv

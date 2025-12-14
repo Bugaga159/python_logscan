@@ -1,0 +1,453 @@
+[
+  {
+    "value": "192.168.1.100",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "10.0.0.50",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "203.0.113.45",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "198.51.100.25",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "172.16.0.5",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "8.8.8.8",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.0.2.10",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "10.10.10.10",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.168.254.100",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "203.0.113.20",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "104.28.29.100",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "1.1.1.1",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "172.217.164.100",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.168.1.1",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "10.0.0.1",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "185.132.189.10",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.168.0.105",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.168.1.50",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "172.217.164.101",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "103.76.106.250",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "185.132.189.11",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.168.1.200",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "10.0.0.2",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "10.1.1.100",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "1.0.0.127",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "192.0.2.100",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "171.25.193.198",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "10.0.2.15",
+    "type": "IP",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "a1b2c3d4e5f678901234567890123456789012345678901234567890abcdef12",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "b2c3d4e5f678901234567890123456789012345678901234567890abcdef1234",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "c3d4e5f6789012345678901234567890123456789012345678901234567890ab",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "f1e2d3c4b5a678901234567890123456789012345678901234567890fedcba98",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "7d865e959b2466918c9863afca942d0fb89d7c9ac0c99bafc3749504ded97730",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "2cf24dba4f21d4288094c1a7c1f8e3d2b1a0987654321fedcba9876543210987",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "8a1a9f334efe386db86e7692428eb2df2770154912656b480222279900999988",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "1f40fc92da241694750979ee6cf582f2d5d7bebb3d122d3ccc60f01476b6b24c",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "2728881a9d1642263e5e5e9c8d0b9e1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "1c8aff951628c7992e44e6e9c8d0b9e1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  },
+  {
+    "value": "56789012345678901234567890123456789012345678901234567890abcdef56",
+    "type": "HASH",
+    "result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 1,
+      "undetected": 70
+    },
+    "date": "2025-12-14 20:39:40"
+  }
+]

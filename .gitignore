@@ -1,0 +1,29 @@
+# Окружения Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Логи и данные
+#logs/
+#output/
+tmp/
+#*.log
+
+# Файлы конфигураций, содержащие секреты
+*.env
+*.key
+
+# Файлы IDE / редакторов
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Файлы системы
+.DS_Store
+Thumbs.db
+
+# Пакетные файлы
+*.egg-info/
+dist/
+build/

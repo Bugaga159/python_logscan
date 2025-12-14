@@ -1,0 +1,57 @@
+2024-03-15 10:30:15.123  INFO 12345 --- [           main] com.example.MyApplication                : Starting MyApplication using Java 17 with PID 12345
+2024-03-15 10:30:16.456  INFO 12345 --- [           main] com.example.MyApplication                : No active profile set, falling back to default profiles: default
+2024-03-15 10:30:20.789  INFO 12345 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2024-03-15 10:30:21.234  INFO 12345 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-03-15 10:30:21.235  INFO 12345 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2024-03-15 10:30:21.890  INFO 12345 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-03-15 10:30:25.111  INFO 12345 --- [nio-8080-exec-1] com.example.service.UserService          : User 'admin' logged in successfully from IP 192.168.1.100
+2024-03-15 10:31:05.222  WARN 12345 --- [nio-8080-exec-2] com.example.security.SecurityFilter      : Potential brute force attempt detected from IP 10.0.0.50 - 6 failed login attempts in 60 seconds
+2024-03-15 10:31:10.333  INFO 12345 --- [nio-8080-exec-3] com.example.service.FileScanService      : Scanning uploaded file with SHA256 hash a1b2c3d4e5f678901234567890123456789012345678901234567890abcdef12
+2024-03-15 10:31:15.444  ERROR 12345 --- [nio-8080-exec-4] com.example.exception.GlobalExceptionHandler : Unhandled exception in request from IP 203.0.113.45: java.lang.NullPointerException
+2024-03-15 10:31:20.555  INFO 12345 --- [nio-8080-exec-5] com.example.service.FileUploadService    : File with MD5 hash d41d8cd98f00b204e9800998ecf8427e uploaded from IP 198.51.100.25
+2024-03-15 10:31:25.666  INFO 12345 --- [nio-8080-exec-6] com.example.service.UserService          : User 'guest' logged out from IP 172.16.0.5
+2024-03-15 10:31:30.777  INFO 12345 --- [nio-8080-exec-7] com.example.service.ConnectionLogger     : Connection established to external server 8.8.8.8:53
+2024-03-15 10:31:35.888  DEBUG 12345 --- [nio-8080-exec-8] com.example.service.FileIntegrityChecker : Calculated SHA1 hash 3a7bd3e2360a94e5678901234567890123456789 for file config.xml
+2024-03-15 10:31:40.999  INFO 12345 --- [nio-8080-exec-9] com.example.service.DatabaseService      : SQL Injection attempt detected from IP 192.0.2.10
+2024-03-15 10:31:45.111  WARN 12345 --- [nio-8080-exec-10] com.example.service.FileScanService      : Suspicious file detected. SHA256: b2c3d4e5f678901234567890123456789012345678901234567890abcdef1234
+2024-03-15 10:31:50.222  INFO 12345 --- [nio-8080-exec-11] com.example.service.UserService          : Session created for user 'test_user' from IP 10.10.10.10
+2024-03-15 10:31:55.333  INFO 12345 --- [nio-8080-exec-12] com.example.service.FileDownloadService  : Download initiated for file with hash e5f6789012345678901234567890123456789012345678901234567890abcdef12
+2024-03-15 10:32:00.444  INFO 12345 --- [nio-8080-exec-13] com.example.service.ConnectionLogger     : New connection from suspicious IP range: 192.168.254.100
+2024-03-15 10:32:05.555  INFO 12345 --- [nio-8080-exec-14] com.example.service.FileScanner          : File integrity check passed for MD5: 5d41402abc4b2a76b9719d911017c592
+2024-03-15 10:32:10.666  ERROR 12345 --- [nio-8080-exec-15] com.example.service.FileUploadService    : Upload blocked for malicious file. Hash: c3d4e5f6789012345678901234567890123456789012345678901234567890ab
+2024-03-15 10:32:15.777  INFO 12345 --- [nio-8080-exec-16] com.example.service.UserService          : Password change requested for user 'jane_doe' from IP 203.0.113.20
+2024-03-15 10:32:20.888  DEBUG 12345 --- [nio-8080-exec-17] com.example.service.FileIntegrityChecker : Calculated SHA256 hash f1e2d3c4b5a678901234567890123456789012345678901234567890fedcba98 for archive.zip
+2024-03-15 10:32:25.999  WARN 12345 --- [nio-8080-exec-18] com.example.service.SecurityFilter       : High number of requests (100) from IP 104.28.29.100 in 1 minute.
+2024-03-15 10:32:30.111  INFO 12345 --- [nio-8080-exec-19] com.example.service.FileScanService      : Scan completed for file with hash 9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08
+2024-03-15 10:32:35.222  INFO 12345 --- [nio-8080-exec-20] com.example.service.NetworkAnalyzer      : Outbound connection to 1.1.1.1:53 established by application process
+2024-03-15 10:32:40.333  INFO 12345 --- [nio-8080-exec-21] com.example.service.FileUploadService    : File 'document.pdf' with SHA1 hash da39a3ee5e6b4b0d3255bfef95601890afd80709 uploaded from IP 172.217.164.100
+2024-03-15 10:32:45.444  INFO 12345 --- [nio-8080-exec-22] com.example.service.UserService          : Admin user 'super_admin' logged in from IP 192.168.1.1
+2024-03-15 10:32:50.555  ERROR 12345 --- [nio-8080-exec-23] com.example.service.DatabaseService      : Failed to execute query from IP 10.0.0.1 - possible SQL injection vector identified.
+2024-03-15 10:32:55.666  INFO 12345 --- [nio-8080-exec-24] com.example.service.FileScanner          : Hash match found in threat database. SHA256: 7d865e959b2466918c9863afca942d0fb89d7c9ac0c99bafc3749504ded97730
+2024-03-15 10:33:00.777  INFO 12345 --- [nio-8080-exec-25] com.example.service.ConnectionLogger     : Connection attempt from known botnet IP: 185.132.189.10
+2024-03-15 10:33:05.888  INFO 12345 --- [nio-8080-exec-26] com.example.service.FileDownloadService  : User 'alice' downloaded file with hash 2cf24dba4f21d4288094c1a7c1f8e3d2b1a0987654321fedcba9876543210987
+2024-03-15 10:33:10.999  WARN 12345 --- [nio-8080-exec-27] com.example.service.FileScanService      : Suspicious file modification detected. New SHA256: 5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8
+2024-03-15 10:33:15.111  INFO 12345 --- [nio-8080-exec-28] com.example.service.UserService          : Login attempt with invalid credentials from IP 192.168.0.105
+2024-03-15 10:33:20.222  INFO 12345 --- [nio-8080-exec-29] com.example.service.FileIntegrityChecker : Calculated MD5 hash 6d7fce9fee471194aa8b5b6e47261564 for log file access.log
+2024-03-15 10:33:25.333  INFO 12345 --- [nio-8080-exec-30] com.example.service.ConnectionLogger     : Internal network scan detected from IP 192.168.1.50
+2024-03-15 10:33:30.444  ERROR 12345 --- [nio-8080-exec-31] com.example.service.FileUploadService    : Virus detected in uploaded file. SHA256: 401b30c9450ebee83841e4234234abcd1234ef567890ghij1234klmn5678opqr
+2024-03-15 10:33:35.555  INFO 12345 --- [nio-8080-exec-32] com.example.service.UserService          : User 'bob' updated profile from IP 2001:db8::1
+2024-03-15 10:33:40.666  DEBUG 12345 --- [nio-8080-exec-33] com.example.service.FileScanner          : Scanning temporary file with hash 8a1a9f334efe386db86e7692428eb2df2770154912656b480222279900999988
+2024-03-15 10:33:45.777  INFO 12345 --- [nio-8080-exec-34] com.example.service.NetworkAnalyzer      : Anomalous data transfer volume detected to IP 172.217.164.101
+2024-03-15 10:33:50.888  INFO 12345 --- [nio-8080-exec-35] com.example.service.FileUploadService    : File 'script.sh' with MD5 hash 7d793037a0764660f2e8a6a7a3b4c5d6 uploaded from IP 103.76.106.250
+2024-03-15 10:33:55.999  WARN 12345 --- [nio-8080-exec-36] com.example.service.SecurityFilter       : Multiple failed authentications from IP 185.132.189.11
+2024-03-15 10:34:00.111  INFO 12345 --- [nio-8080-exec-37] com.example.service.FileScanService      : File signature verification successful for installer.exe (SHA256: 1f40fc92da241694750979ee6cf582f2d5d7bebb3d122d3ccc60f01476b6b24c)
+2024-03-15 10:34:05.222  INFO 12345 --- [nio-8080-exec-38] com.example.service.ConnectionLogger     : Successful SSH connection from IP 192.168.1.200
+2024-03-15 10:34:10.333  INFO 12345 --- [nio-8080-exec-39] com.example.service.FileDownloadService  : Initiated download of update package (SHA1: 9876543210fedcba9876543210fedcba98765432)
+2024-03-15 10:34:15.444  ERROR 12345 --- [nio-8080-exec-40] com.example.service.DatabaseService      : Access denied error for query from IP 10.0.0.2
+2024-03-15 10:34:20.555  INFO 12345 --- [nio-8080-exec-41] com.example.service.FileScanner          : Suspicious PE file header detected in file with hash 3a7bd3e2360a94e5678901234567890123456789
+2024-03-15 10:34:25.666  INFO 12345 --- [nio-8080-exec-42] com.example.service.UserService          : Password reset link generated for user 'charlie' from IP 10.1.1.100
+2024-03-15 10:34:30.777  INFO 12345 --- [nio-8080-exec-43] com.example.service.ConnectionLogger     : DNS query to malicious domain resolved via IP 1.0.0.127
+2024-03-15 10:34:35.888  DEBUG 12345 --- [nio-8080-exec-44] com.example.service.FileIntegrityChecker : Calculated SHA256 for backup.sql: 2728881a9d1642263e5e5e9c8d0b9e1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e
+2024-03-15 10:34:40.999  WARN 12345 --- [nio-8080-exec-45] com.example.service.FileUploadService    : Attempted upload of executable file (.exe) from IP 192.0.2.100 - blocked by policy.
+2024-03-15 10:34:45.111  INFO 12345 --- [nio-8080-exec-46] com.example.service.FileScanService      : Threat level low for file with hash 1c8aff951628c7992e44e6e9c8d0b9e1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7
+2024-03-15 10:34:50.222  INFO 12345 --- [nio-8080-exec-47] com.example.service.NetworkAnalyzer      : Connection to TOR exit node IP 171.25.193.198 blocked
+2024-03-15 10:34:55.333  INFO 12345 --- [nio-8080-exec-48] com.example.service.FileDownloadService  : File download completed for hash 56789012345678901234567890123456789012345678901234567890abcdef56
+2024-03-15 10:35:00.444  INFO 12345 --- [nio-8080-exec-49] com.example.service.UserService          : Session timeout for inactive user 'temp_user' from IP 10.0.2.15
+2024-03-15 10:35:05.555  INFO 12345 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2024-03-15 10:35:06.666  INFO 12345 --- [           main] com.example.MyApplication                : Started MyApplication in 30.1 seconds (process running for 35)
