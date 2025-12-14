@@ -85,12 +85,6 @@ logscan/
    pip install -r requirements.txt
    ```
 
-4. **(Опционально) Проверяем, что всё работает**  
-
-   ```bash
-   python -m unittest discover -s tests
-   ```
-
 ---
 
 ## Запуск CLI‑утилиты
